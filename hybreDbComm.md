@@ -1,0 +1,3 @@
+By default communicating between an application and HybreDb is done over a TCP port opened on port 4242, the port number can be configured in the app.config file. 
+
+Every message transmitted onto this port is prefixed with the messages length in bytes, this length is send as an 32 bit integer. Next the string (utf-16) containing JSON with the command and parameters is send. A working implementation on NodeJS can be found at HybreDbWeb/HybreDb.js.
